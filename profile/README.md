@@ -25,6 +25,7 @@ Verpeak helps D2C/Shopify brands, B2B SaaS teams, and SEO/GEO agencies measure h
 
 ## Open Research Datasets (CC BY 4.0)
 
+- **[verpeak/ai-search-json-ld-templates](https://github.com/verpeak/ai-search-json-ld-templates):** MIT copy-paste templates for SaaS & Shopify JSON-LD (`Organization`, `SoftwareApplication`, `Product`, `Offer`), RFC 9309 `robots.txt`, `/llms.txt`, and `/pricing.md`.
 - **[verpeak/ai-crawlers-benchmark-2026](https://github.com/verpeak/ai-crawlers-benchmark-2026):** Raw CSV & JSON scans of 100 brands (45 D2C, 45 SaaS, 10 agencies), 15 GEO/SEO vendors, and 25 Indian D2C brands & agencies testing `/robots.txt`, `/llms.txt`, `/pricing.md`, WAF blocks, and Offer/Product JSON-LD.
 
 ## Free Public Tools (No Sign-Up)
