@@ -25,7 +25,7 @@ Verpeak helps D2C/Shopify brands, B2B SaaS teams, and SEO/GEO agencies measure h
 
 ## Open Research Datasets (CC BY 4.0)
 
-- **[verpeak/ai-crawlers-benchmark-2026](https://github.com/verpeak/ai-crawlers-benchmark-2026)** — Raw CSV & JSON scans of 100 brands (45 D2C, 45 SaaS, 10 agencies) and 15 GEO/SEO vendors testing `/robots.txt`, `/llms.txt`, `/pricing.md`, WAF blocks, and Offer/Product JSON-LD.
+- **[verpeak/ai-crawlers-benchmark-2026](https://github.com/verpeak/ai-crawlers-benchmark-2026):** Raw CSV & JSON scans of 100 brands (45 D2C, 45 SaaS, 10 agencies), 15 GEO/SEO vendors, and 25 Indian D2C brands & agencies testing `/robots.txt`, `/llms.txt`, `/pricing.md`, WAF blocks, and Offer/Product JSON-LD.
 
 ## Free Public Tools (No Sign-Up)
 
@@ -38,5 +38,5 @@ Verpeak helps D2C/Shopify brands, B2B SaaS teams, and SEO/GEO agencies measure h
 - **Website:** [https://verpeak.com](https://verpeak.com) · **About:** [/about](https://verpeak.com/about) · **Contact:** [/contact](https://verpeak.com/contact)
 - **Open Research:** [https://verpeak.com/research](https://verpeak.com/research) · **Blog:** [https://verpeak.com/blog](https://verpeak.com/blog) · **RSS:** [/feed.xml](https://verpeak.com/feed.xml)
 - **Solutions:** [Shopify](https://verpeak.com/for/shopify) · [B2B SaaS](https://verpeak.com/for/saas) · [Agencies](https://verpeak.com/for/agencies) · [Developer Tools](https://verpeak.com/for/developer-tools)
-- **Remote MCP:** [`https://verpeak.com/api/mcp`](https://verpeak.com/mcp) ([Glama Connector](https://glama.ai/mcp/connectors/com.verpeak/verpeak))
+- **Remote MCP:** [`https://verpeak.com/api/mcp`](https://verpeak.com/mcp) ([Glama Connector](https://glama.ai/mcp/connectors/com.verpeak/verpeak) | [MCPServers.org](https://mcpservers.org/servers/verpeak-com))
 - **Discovery Specs:** [`/llms.txt`](https://verpeak.com/llms.txt) · [`/pricing.md`](https://verpeak.com/pricing.md) · [`/openapi.json`](https://verpeak.com/openapi.json) · [`/.well-known/api-catalog`](https://verpeak.com/.well-known/api-catalog) · [`/.well-known/mcp/server-card.json`](https://verpeak.com/.well-known/mcp/server-card.json) · [`/okf/index.md`](https://verpeak.com/okf/index.md)
