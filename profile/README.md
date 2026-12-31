@@ -32,6 +32,7 @@ Verpeak helps D2C/Shopify brands, B2B SaaS teams, and SEO/GEO agencies measure h
 
 - **AI Bots & `robots.txt` Checker:** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker?utm_source=github&utm_medium=readme&utm_campaign=github-org-profile)
 - **`/llms.txt`, `/pricing.md` & JSON-LD Generator:** [verpeak.com/tools/llms-txt-generator](https://verpeak.com/tools/llms-txt-generator?utm_source=github&utm_medium=readme&utm_campaign=github-org-profile)
+- **`/pricing.md` Validator:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator?utm_source=github&utm_medium=readme&utm_campaign=github-org-profile)
 - **All 9 Free Tools:** [verpeak.com/tools](https://verpeak.com/tools?utm_source=github&utm_medium=readme&utm_campaign=github-org-profile)
 
 ## Official Links & Machine-Readable Discovery
